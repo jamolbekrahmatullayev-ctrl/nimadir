@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sport Komanda Menejeri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>⚽ Sport Komanda Menejeri</h1>
+
+    <!-- O'yinchilar ro'yxati -->
+    <section class="card">
+      <h2>O'yinchilar Ro'yxati</h2>
+      <ul id="players-list">
+        <li>Ronaldo - Huqumchi</li>
+        <li>Messi - Yarim himoyachi</li>
+        <li>Neymar - Huqumchi</li>
+      </ul>
+      <input type="text" id="playerName" placeholder="O'yinchi ismi...">
+      <button onclick="addPlayer()">➕ Qo'shish</button>
+    </section>
+
+    <!-- O'yin natijalari -->
+    <section class="card">
+      <h2>O'yin Natijalari</h2>
+      <p>Real Madrid 1 - 2 Barcelona</p>
+      <p>PSG 3 - 0 Chelsea</p>
+    </section>
+
+    <!-- Statistikalar -->
+    <section class="card">
+      <h2>Statistika</h2>
+      <p>Umumiy o'yinlar: <span id="totalGames">22</span></p>
+      <p>Umumiy gollar: <span id="totalGoals">6</span></p>
+    </section>
+
+    <!-- Calendar -->
+    <section class="card">
+      <h2>Kalendar</h2>
+      <p>📅 Keyingi o'yin: 25-Avgust, 2025</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
